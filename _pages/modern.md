@@ -33,13 +33,16 @@ In the 16th-18th centuries, a scientific revolution shattered medieval certainti
 2.  You will improve your ability to read and understand texts from an intellectual context that is not your own.
 3.  You will improve your ability to follow and evaluate arguments on their own merits.
 4.  You will improve your ability to explore and defend philosophical positions in written and oral communication.
+5.  You will make progress towards cultivating the virtue of attentiveness.
 
 ## Assignments and Grading
 
-* Participation - 15%
-* Quizzes -	20%
+* Participation - 5%
+* Quizzes -	15%
+* Journal - 10%
 * Oral Exams - 30%
-* Argument Paper - 35%
+* Argument Paper - 25%
+* Author Meets Critics - 15%
 
 ### Participation
 
@@ -71,16 +74,44 @@ There are a few purposes to these quizzes.  One is that they will help you test 
 
 Because these quizzes are designed to help you prepare for, and better understand the class sessions in which they are given, missed quizzes cannot be made up.  However, I will drop your _two_ lowest quiz grades, recognizing that sometimes life gets in the way.
 
+### Journal
+
+At the end of each class, I will give you a philosophical prompt and ask you to reflect, and write, about it.  For this, I am going to ask you to use a physical notebook or journal (please keep it separate from your regular notes, as you will need to periodically turn it in to me).  This assignment has a few goals.
+
+First, the prompts will give you a chance to think about the philosophical issues at play _before_ we read the material for the next class.  Doing so gives you a chance to consider your own thoughts before you worry about what the text says, and it will help you better understand why, and what, that text is doing.
+
+Second, by asking you to do this in class, in a paper notebook, I am giving us another opportunity to practice attentiveness.  I am going to ask you to just sit with your thoughts, to see which seem to have promise and which are not going anywhere. 
+
+Finally, this journal will give you starting points for the written assignments in the course.  One challenge students often identify in writing an open-ended philosophy paper is not knowing where to start.  Your journal will contain a set of ideas that you could start with, and journaling will help you develop the skills to come up with other new topics.
+
+### Argument Development Paper
+
+Choose the notebook entry where the reading most challenged what you wrote. Attach a photo or copy of that entry. From there, you're going to engage with the arguments being offered.  You will have three tasks in the paper, each should be about a page long:
+
+1.  Your argument: Reconstruct the idea from your notebook as an argument, in standard form, with prose explaining each premise.
+2.  The philosopher's argument: State the relevant argument from the reading, in standard form, with prose explaining each premise.
+3.  What follows: Do one of the following, identifying the specific premise at issue:
+	* Revise: give a revised version of your argument that survives the philosopher's challenge.
+	* Abandon: show which of your premises fails and why, and say what a better view would need to do.
+    * Hold firm: show where the philosopher's argument fails against your view.
+
+The goal for this assignment is to practice your ability to identify, make, and critique arguments.  You can think of this as a practice run for the larger argument paper later in the semester.  My feedback will focus on four criteria:
+
+* Reconstruction of _your_ idea - how well do you turn your own idea into a clear argument?
+* Reconstruction of the *philosopher's* idea - how accurately do you put the relevant philosopher's view as an argument?
+* Handling of the conflict - the strength of your argument for revising, abandoning, or holding firm.
+* Clarity - am I able to clearly identify the arguments you are engaged with.
+
 ### Oral Exams
 
-At three points in the semester, I will ask you to schedule a meeting with me to discuss the views of one of the philosophers we have focused on.  I'll ask you to begin the conversation by **summarizing** the core themes of that thinker's philosophical project.  What are they trying to do?  What are their main positions?
+At three points in the semester, I will ask you to schedule a meeting with me for an oral exam.  I understand that 'oral exams' probably sounds fairly scary, and you probably haven't done them in any of your other classes.  They will require preparation, but it is my expectation that if you've been doing the work - reading, thinking, and discussing the sources in class, you'll be a long way towards being ready.
+
+For the first two oral exams, we'll focus on one of the philosophers we have recently been reading.  I'll ask you to begin the conversation by **summarizing on idea from that thinker you found intersting**.  What are they trying to do?  Why do they hold that view?  The third oral exam is discussed below, in the 'Author Meets Critics' section.
 
 From there, we'll have a philosophical conversation!  I might ask you to elaborate on what you've said, or I might ask about ideas you haven't touched on, or I might push back on your own ideas.  As you will see from the rubric below, the goal is not encyclopedic knowledge of that thinker's project that you can give off the top of your head.  Instead, I am looking for an understanding of the core commitments of the project (you should know the big ideas off the top of your head), and an ability to talk through the complex parts.  That is, I am looking for your ability to reason through the answers to my questions, to use the text to support your analysis, or indeed, to use the text on the fly to find the answer to a question.  You can bring in a page of notes, which you may want to use to highlight (or even copy down) key passages, and you can bring copies of the texts.  If you do bring notes, I will ask you to give me a copy of them.
 
-I understand that 'oral exams' probably sounds fairly scary, and you probably haven't done them in any of your other classes.  They will require preparation, but it is my expectation that if you've been doing the work - reading, thinking, and discussing the sources in class, you'll be a long way towards being ready.  Recognizing how stressful they can be, I'm also going to use a simplified rubric based on three simple questions:
-
-* Do you know what the *central questions* are that the thinker is trying to answer? (1 point)
-* Are you able to provide a *roughly accurate* summary of how they answer them? (1 point)
+* Are you able to articulate the central questions that the author is trying to answer and give a broadly accurate summary of how the author answers them? (1 point)
+* Do you support your analyses by interpreting textual evidence and grounding your interpretation in the textual choices of the author? (1 point)
 * Do you show *thoughtful engagement* when answering my questions? (2 points)
 
 You'll notice that these questions do not require mastery of the material in question. I don't expect mastery in a conversation - I expect you to show me that you are thinking.  Here's what I'll be looking for to show me that you're thinking it through:
@@ -93,10 +124,9 @@ You'll notice that these questions do not require mastery of the material in que
 
 You don't need to do all of these things, but if you are doing ones relevant to our conversation, you'll show me that you are thinking critically about the material.
 
-
 ### Paper Project
 
-In this paper, you will enter into the philosophical discussion begun and carried through the Modern period.  The central aims of the assignment are for you to practice philosophical argumentation, clear writing, and the practice of dialogue through your writing.  To engage in that dialogue, we (and I am part of it too!) will write this paper in four parts:
+In this paper, you will enter into the philosophical discussion begun and carried through the Modern period.  The central aims of the assignment are for you to practice philosophical argumentation, clear writing, and the practice of dialogue through your writing.  To engage in that dialogue, we (and I am part of it too!) this project has four parts:
 
 1. _Project Proposal_ - the first step is to provide me with a short 1-2 page summary of (a) what philosophical question you want to write about, (b) what texts you want to use to help you answer it, and (c) why you picked those sources.  You do not need to have your arguments worked out at this point.  Instead, the purpose of this assignment is to help you start thinking about the project early, and for me to help you avoid any potential dead-ends or pitfalls.
 
@@ -104,23 +134,39 @@ In this paper, you will enter into the philosophical discussion begun and carrie
 
 3. _Reply_ - the reply should be a philosophical reply, rather than a peer review.  This means that you should be focused on the ideas expressed, rather than writing concerns (such as organization, spelling, or syntax).   I recommend considering it as a public letter.  That is, you can write it directly to the author of the paper, but in a style that presumes it will be widely read.  For example, you might ask the author to clarify unclear notions, or to suggest alternative arguments or explanations.  You might also offer objections, counter-arguments, and problematic cases.  Consider yourself a philosopher engaged in dialogue with another philosopher.  This paper should be approximately 2-3 pages long.
 
-4. _Follow-up_ - the follow-up is then your chance to reply to the questions and challenges raised by both my reply, and the reply of your classmate.  You might do so by answering our questions, refuting our objections, or changing your arguments in light of them.  That is, it is perfectly fine to recognize that an objection is a good one, and you could use your follow-up to address how you might change your view in response to it.  The follow-up does not need to address every issue raised in the replies (you can choose the important ones), but be careful not to simply avoid a question or challenge because it is difficult to answer.  Your follow-up should be 3-4 pages long.
+4. _Author Meets Critics Conversation_ - see below!
 
-The whole project is worth 35% of your grade, with 5% being earned by submitting the Argument Paper and the Reply paper on time with appropriate effort, and the remaining 30% is a grade earned for the entire project upon final submission.  It is the whole project, rather than each individual part, that receives a grade because the most important part of this project is that engage in continuous thinking, reflection, and engagement with your ideas - whether that means changing them, refining them, or defending them.
+The whole project is worth 25% of your grade.  20% will be assigned based on the argument paper, and the remaining 5% for the reply paper.
 
 _Rubric_
 
 ||**Exemplary (4.0)**|**Good (3.0)**|**Adequate (2.0)**|**Poor (1.0)**|
 |---|:---|:---|:---|:---|
-|**Understanding**|	The paper demonstrates a strong command of the discussed positions and ideas.|The paper demonstrates an understanding of the key ideas, but misses nuances.|The paper misunderstands one or more central positions or ideas.|The paper frequently misunderstands central positions or ideas.|
+|**Thoroughness**|	The paper demonstrates depth in understanding and in evidence.|The paper demonstrates an understanding of the key ideas and evidence, but misses nuances.|The paper misunderstands one or more central positions or ideas or has large gaps in evidence.|The paper frequently misunderstands central positions or ideas or frequently lacks evidence.|
 |**Charity**|The paper presents all views fairly, and in the best possible light.|The views are expressed fairly, but not always in their strongest form.|Views are misrepresented as being weaker than they really are.|Views are presented in clearly problematic ways inconsistent with the original texts.|
 |**Intellectual Creativity**|The author frequently contributes his/her own ideas to the paper.|The author makes a novel contribution, but does not go far beyond his/her sources.|The author has a novel idea, but does not develop it with a supporting argument.|The author does not contribute any ideas of his or her own.|
-|**Soundness**|	The arguments presented in the paper are valid and based on true premises.|The paper’s arguments are thoughtfully constructed, though have minor errors.|The central arguments of the paper are clearly invalid or rely on unsupported claims.|The paper makes little effort to make sound arguments, and instead simply asserts key claims.|
-|**Support**|The paper supports all of its claims with relevant evidence.|The paper provides some, but not sufficient, evidence for its claims.|The paper fails to support key contentions with evidence.|The paper makes little effort to provide supporting evidence.|
-|**Clear Communication**|The paper explains its jargon, and is free from syntactical and typographical errors.|The paper is readable and largely free from errors, but needs additional proof-reading.|The paper has errors which inhibit the clarity of the author’s claims.|The paper makes frequent errors that inhibit readability.|
-|**Diligence**|The paper draws on a range of sources, and makes use of important and relevant work.|The paper draws on a range of sources, and misses essential relevant work.|The paper draws on a limited number of sources and misses essential relevant work.|The author makes little effort to build off the relevant literature in the field.|
 |**Intellectual Humility**|The author’s claims always match his or her evidence (not claiming more than his/her evidence shows).|The author occasionally makes claims that go beyond his/her evidence in subtle ways.|The author makes claims that go well beyond what his or her evidence actually shows.|The author makes claims that are not based upon supporting arguments.|
 |**Intellectual Honesty**|The author notes the contributions of others, and always uses their sources fairly.|The author always uses their sources fairly, but does not always accurately note the contributions of others (e.g., not using a proper citation format).|The author uses sources unfairly (e.g., taking quotes well out of context), and has an inadequate bibliography.|N/A (Papers with more substantive problems with intellectual honesty will be considered plagiarized).|
+|**Clear Communication**|The paper explains its jargon, and is free from syntactical and typographical errors.|The paper is readable and largely free from errors, but needs additional proof-reading.|The paper has errors which inhibit the clarity of the author’s claims.|The paper makes frequent errors that inhibit readability.|
+
+### Author Meets Critics
+
+The final oral exam will be a combination of what you did on the first two oral exams, and your work on your argument paper.  It is your chance to reply to the questions and challenges raised by both my reply, and the reply of your classmate.  
+
+You'll do this in a conversation between three figures: you, me, and Kant (me again).  I'll first ask you to open the discussion by picking one of the objections raised by either me, or your classmate, and discussing how you will respond to it.  You might do so by answering our questions, refuting our objections, or changing your arguments in light of them.  That is, it is perfectly fine to recognize that an objection is a good one, and you could use your follow-up to address how you might change your view in response to it.  
+
+From there, the discussion will be more open, akin to the first two oral exams.  I'll first ask follow-up questions about your paper.  I might push back on how you answer the reply papers, or push you to address one of the points I or your classamte brought up.  I might ask for more clarification on something in your essay, or ask you to explain why you took a position that you did.  
+
+After that, we'll move into the third portion of the exam. I'll adopt the persona of Immanuel Kant, and begin by asking you what Kant might say about your project.  I'll then ask you follow-up questions that will push you to explain Kant's views, and to consider them in light of your own project.
+
+This will be the final exam assignment for the course, and will need to be scheduled during finals week.  I will not be able to fit everyone into our final exam slot, so I strongly encourage you to look ahead in your schedule to make sure you can find a time that fits your own finals week schedule.  
+
+The rubric for this assignment will be a slightly modified version of the one used for the first two oral exams:
+
+* Are you able to articulate a thoughtful and relevant response to the challenges made to your argument? (1 point)
+* Do you support your analyses by interpreting textual evidence and grounding your interpretation in the textual choices of the author? (1 point)
+* Do you show *thoughtful engagement* when answering my questions? (2 points)
+
 
 ## Resources
 

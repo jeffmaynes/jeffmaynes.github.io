@@ -131,7 +131,7 @@ I will be looking for:
 * Perceptive self-evaluation that demonstrates intellectual honesty in applying the principles to oneself; 
 * A well-structured and well-written essay.
 
-It will be due at the beginning of our final exam period, which is **Tuesday, December 15th, at 1:30PM**.
+It will be due at the beginning of our final exam period, which is **Tuesday, December 15th, at 1:30PM**.  Your reflection should be approximately 3 pages.
 
 ## Course Policies
 
