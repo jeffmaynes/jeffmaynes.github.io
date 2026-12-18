@@ -84,6 +84,8 @@ Second, by asking you to do this in class, in a paper notebook, I am giving us a
 
 Finally, this journal will give you starting points for the written assignments in the course.  One challenge students often identify in writing an open-ended philosophy paper is not knowing where to start.  Your journal will contain a set of ideas that you could start with, and journaling will help you develop the skills to come up with other new topics.
 
+I will periodically ask students to turn in their journals, which will be graded on an effort scale (check-plus, check, no credit) based on whether it was complete, and whether you actively engaged with the question.  
+
 ### Argument Development Paper
 
 Choose the notebook entry where the reading most challenged what you wrote. Attach a photo or copy of that entry. From there, you're going to engage with the arguments being offered.  You will have three tasks in the paper, each should be about a page long:
@@ -159,14 +161,13 @@ From there, the discussion will be more open, akin to the first two oral exams. 
 
 After that, we'll move into the third portion of the exam. I'll adopt the persona of Immanuel Kant, and begin by asking you what Kant might say about your project.  I'll then ask you follow-up questions that will push you to explain Kant's views, and to consider them in light of your own project.
 
-This will be the final exam assignment for the course, and will need to be scheduled during finals week.  I will not be able to fit everyone into our final exam slot, so I strongly encourage you to look ahead in your schedule to make sure you can find a time that fits your own finals week schedule.  
+This will be the final exam assignment for the course, and will need to be scheduled during finals week.  I will not be able to fit everyone into our final exam slot, so I strongly encourage you to look ahead in your schedule to make sure you can find a time that fits your own finals week schedule.
 
 The rubric for this assignment will be a slightly modified version of the one used for the first two oral exams:
 
 * Are you able to articulate a thoughtful and relevant response to the challenges made to your argument? (1 point)
 * Do you support your analyses by interpreting textual evidence and grounding your interpretation in the textual choices of the author? (1 point)
 * Do you show *thoughtful engagement* when answering my questions? (2 points)
-
 
 ## Resources
 
@@ -193,7 +194,7 @@ Here's how I think about due dates: they are there for you.  What does that mean
 
 Daily quizzes cannot be made up or submitted late, because their purpose is to help you prepare for and engage in that day's class discussions.  Recognizing, however, that things happen and you may need to miss class or might be less prepared than you would have liked to be, I will be dropping the two lowest quiz grades.
 
-For the paper, you may need flexiblity.  It's a big project and conflicts with other responsibilities may get in the way.  Part of learning how to work under deadlines is planning ahead in a professionally responsible way to get more time.  I am willing to grant extensions if you plan ahead and ask for one (at least 24 hours before the paper is due), but will refuse to grant an extension if you regularly ask for one (asking for more time in a professionally responsible way is perfectly reasonable, but developing a habit of needing it is not).  When you ask for an extension, please specify how much extra time you will need.  Please note that I will be less flexible with extra time on the argument paper, because your classmate writing a reply to you will need time to do that work.
+For the paper, you may need flexiblity.  It's a big project and conflicts with other responsibilities may get in the way.  Part of learning how to work under deadlines is planning ahead in a professionally responsible way to get more time.  I am willing to grant extensions if you plan ahead and ask for one (at least 24 hours before the paper is due), but will refuse to grant an extension if you regularly ask for one (asking for more time in a professionally responsible way is perfectly reasonable, but developing a habit of needing it is not).  When you ask for an extension, please specify how much extra time you will need (though I reserve the right to make the final decision for how much extra time you will get).
 
 **Academic Honesty and AI Use**
 
@@ -238,14 +239,14 @@ Lindsey Tropper (Cohen) is the Title IX Coordinator at St. Lawrence University (
 |Th. 1.22|Descartes, _Meditations on First Philosophy_, Meditation 3 (pgs. 47-54)||
 |Tu. 1.27|Descartes, _Meditations on First Philosophy_, Meditations 4 and 5 (pgs. 54-61)||	
 |Th. 1.29|Descartes, _Meditations on First Philosophy_, Meditation 6 (pgs. 61-68)||
-|Tu. 2.3|Princess Elisabeth and Descartes, _Correspondence_ (pgs. 93-99)||
-|Th. 2.5|Descartes and Hobbes, _Objections and Replies_ Third Set of Replies (pgs. 76-79)||
+|Tu. 2.3|Princess Elisabeth and Descartes, _Correspondence_ (pgs. 93-99), Hobbes, "Against Meditaton II" (pgs. 76-79)||
 
 **Unit Two – Rationalist Debates**
 
 |**Date**|**Reading**|**Assignments Due**|
 |---|:---|:---|
-|Tu. 2.10|Spinoza, _The Ethics_, to Proposition 16 (pgs. 172-179)|Oral Exam #1 This Week|
+|Th. 2.5|Spinoza, _The Ethics_, to Proposition 11 (pgs. 172-177)|Oral Exam #1 This Week|
+|Tu. 2.10||Spinoza, _The Ethics_, Proposition 12 to 16, Appendix (177-179, 188-192) |
 |Th. 2.12|Conway, _The Principles of the Most Ancient and Modern Philosophy_, Ch. 8 (pgs. 154-159)||
 |Tu. 2.17|Conway, _The Principles of the Most Ancient and Modern Philosophy_, Ch. 8 (pgs. 159-164)||
 |Th. 2.19|_No Class - Winter Break_||
@@ -258,7 +259,7 @@ Lindsey Tropper (Cohen) is the Title IX Coordinator at St. Lawrence University (
 |---|:---|:---|
 |Tu. 3.3|Locke, _Essay Concerning Human Understanding_, Bk. I, Ch. 1-2 (pgs. 346-352)|Oral Exam #2 This Week|	
 |Th. 3.5|Locke, _Essay Concerning Human Understanding_, Bk. II, Ch. 1-3 (pgs. 352-359)||
-|Tu. 3.10|Locke, _Essay Concerning Human Understanding_, Bk. II, Ch. 10-12, 22 (pgs. 369-372, 387-389)||	
+|Tu. 3.10|Locke, _Essay Concerning Human Understanding_, Bk. II, Ch. 8, 10-11 (pgs. 362-367, 369-370)||	
 |Th. 3.12|Locke, _Essay Concerning Human Understanding_, Bk. IV, Ch. 1-2 (pgs. 416-422)|Project Proposal|
 |Tu. 3.17|Berkeley, _Principles of Human Knowledge_, Part I (pgs 487-493)|Oral Exam #3 This Week (or after break)|	
 |Th. 3.19|Lady Shepherd, _Essays on the Perception of an External Universe_ (pgs. 549-553)||
